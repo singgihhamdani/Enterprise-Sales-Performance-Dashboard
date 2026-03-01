@@ -1,0 +1,21 @@
+branch_id,branch_name,region,city,monthly_target
+BR001,Jakarta Branch,West,Jakarta,343700000
+BR002,Bandung Branch,West,Bandung,395100000
+BR003,Medan Branch,West,Medan,418100000
+BR004,Palembang Branch,West,Palembang,369600000
+BR005,Padang Branch,West,Padang,423400000
+BR006,Batam Branch,West,Batam,411100000
+BR007,Banda Aceh Branch,West,Banda Aceh,401500000
+BR008,Pekanbaru Branch,West,Pekanbaru,358700000
+BR009,Bandar Lampung Branch,West,Bandar Lampung,393900000
+BR010,Surabaya Branch,Central,Surabaya,251400000
+BR011,Semarang Branch,Central,Semarang,386500000
+BR012,Yogyakarta Branch,Central,Yogyakarta,432500000
+BR013,Denpasar Branch,Central,Denpasar,352500000
+BR014,Balikpapan Branch,Central,Balikpapan,387700000
+BR015,Banjarmasin Branch,Central,Banjarmasin,364800000
+BR016,Pontianak Branch,Central,Pontianak,371300000
+BR017,Makassar Branch,East,Makassar,352000000
+BR018,Manado Branch,East,Manado,364600000
+BR019,Ambon Branch,East,Ambon,397400000
+BR020,Jayapura Branch,East,Jayapura,404500000

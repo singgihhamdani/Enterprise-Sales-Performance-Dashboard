@@ -1,0 +1,151 @@
+product_id,product_name,category,subcategory,cost_price,selling_price,margin_pct
+PRD001,Electronics Item 1,Electronics,Sub-Electronics,11476000,15650000,0.27
+PRD002,Electronics Item 2,Electronics,Sub-Electronics,13149000,18552500,0.29
+PRD003,Electronics Item 3,Electronics,Sub-Electronics,4657000,6387500,0.27
+PRD004,Electronics Item 4,Electronics,Sub-Electronics,2679000,4131000,0.35
+PRD005,Electronics Item 5,Electronics,Sub-Electronics,9935000,13481000,0.26
+PRD006,Electronics Item 6,Electronics,Sub-Electronics,7912000,10617000,0.25
+PRD007,Electronics Item 7,Electronics,Sub-Electronics,2535000,3534500,0.28
+PRD008,Electronics Item 8,Electronics,Sub-Electronics,9279000,14065500,0.34
+PRD009,Electronics Item 9,Electronics,Sub-Electronics,10195000,14156500,0.28
+PRD010,Electronics Item 10,Electronics,Sub-Electronics,11647000,18063000,0.36
+PRD011,Electronics Item 11,Electronics,Sub-Electronics,7873000,10981500,0.28
+PRD012,Electronics Item 12,Electronics,Sub-Electronics,10654000,15042500,0.29
+PRD013,Electronics Item 13,Electronics,Sub-Electronics,1106000,1738500,0.36
+PRD014,Electronics Item 14,Electronics,Sub-Electronics,3615000,5602000,0.35
+PRD015,Electronics Item 15,Electronics,Sub-Electronics,6574000,9281000,0.29
+PRD016,Electronics Item 16,Electronics,Sub-Electronics,4527000,7465000,0.39
+PRD017,Electronics Item 17,Electronics,Sub-Electronics,6514000,8866500,0.27
+PRD018,Electronics Item 18,Electronics,Sub-Electronics,7224000,9822000,0.26
+PRD019,Electronics Item 19,Electronics,Sub-Electronics,14885000,21313000,0.3
+PRD020,Electronics Item 20,Electronics,Sub-Electronics,5333000,8479500,0.37
+PRD021,Home Appliance Item 21,Home Appliance,Sub-Home Appliance,4063000,5279500,0.23
+PRD022,Home Appliance Item 22,Home Appliance,Sub-Home Appliance,3400000,4056500,0.16
+PRD023,Home Appliance Item 23,Home Appliance,Sub-Home Appliance,2701000,3722500,0.27
+PRD024,Home Appliance Item 24,Home Appliance,Sub-Home Appliance,3262000,4273000,0.24
+PRD025,Home Appliance Item 25,Home Appliance,Sub-Home Appliance,869000,1030500,0.16
+PRD026,Home Appliance Item 26,Home Appliance,Sub-Home Appliance,2166000,2951000,0.27
+PRD027,Home Appliance Item 27,Home Appliance,Sub-Home Appliance,953000,1320500,0.28
+PRD028,Home Appliance Item 28,Home Appliance,Sub-Home Appliance,1127000,1421000,0.21
+PRD029,Home Appliance Item 29,Home Appliance,Sub-Home Appliance,4014000,5319000,0.25
+PRD030,Home Appliance Item 30,Home Appliance,Sub-Home Appliance,3288000,3982500,0.17
+PRD031,Home Appliance Item 31,Home Appliance,Sub-Home Appliance,3210000,3921500,0.18
+PRD032,Home Appliance Item 32,Home Appliance,Sub-Home Appliance,2487000,3339500,0.26
+PRD033,Home Appliance Item 33,Home Appliance,Sub-Home Appliance,884000,1165500,0.24
+PRD034,Home Appliance Item 34,Home Appliance,Sub-Home Appliance,1701000,2209500,0.23
+PRD035,Home Appliance Item 35,Home Appliance,Sub-Home Appliance,2305000,2792500,0.17
+PRD036,Home Appliance Item 36,Home Appliance,Sub-Home Appliance,3408000,4210000,0.19
+PRD037,Home Appliance Item 37,Home Appliance,Sub-Home Appliance,4862000,5950500,0.18
+PRD038,Home Appliance Item 38,Home Appliance,Sub-Home Appliance,2956000,4085500,0.28
+PRD039,Home Appliance Item 39,Home Appliance,Sub-Home Appliance,758000,929500,0.18
+PRD040,Home Appliance Item 40,Home Appliance,Sub-Home Appliance,562000,770500,0.27
+PRD041,Home Appliance Item 41,Home Appliance,Sub-Home Appliance,3586000,4428000,0.19
+PRD042,Home Appliance Item 42,Home Appliance,Sub-Home Appliance,2028000,2844000,0.29
+PRD043,Home Appliance Item 43,Home Appliance,Sub-Home Appliance,4946000,6883500,0.28
+PRD044,Home Appliance Item 44,Home Appliance,Sub-Home Appliance,2877000,3516500,0.18
+PRD045,Home Appliance Item 45,Home Appliance,Sub-Home Appliance,4389000,5551000,0.21
+PRD046,Fashion Item 46,Fashion,Sub-Fashion,708000,1164000,0.39
+PRD047,Fashion Item 47,Fashion,Sub-Fashion,321000,477500,0.33
+PRD048,Fashion Item 48,Fashion,Sub-Fashion,624000,1053500,0.41
+PRD049,Fashion Item 49,Fashion,Sub-Fashion,648000,1055000,0.39
+PRD050,Fashion Item 50,Fashion,Sub-Fashion,647000,1043500,0.38
+PRD051,Fashion Item 51,Fashion,Sub-Fashion,274000,547500,0.5
+PRD052,Fashion Item 52,Fashion,Sub-Fashion,191000,319500,0.4
+PRD053,Fashion Item 53,Fashion,Sub-Fashion,143000,260500,0.45
+PRD054,Fashion Item 54,Fashion,Sub-Fashion,162000,242000,0.33
+PRD055,Fashion Item 55,Fashion,Sub-Fashion,213000,393500,0.46
+PRD056,Fashion Item 56,Fashion,Sub-Fashion,482000,830000,0.42
+PRD057,Fashion Item 57,Fashion,Sub-Fashion,444000,712000,0.38
+PRD058,Fashion Item 58,Fashion,Sub-Fashion,529000,890500,0.41
+PRD059,Fashion Item 59,Fashion,Sub-Fashion,616000,1167000,0.47
+PRD060,Fashion Item 60,Fashion,Sub-Fashion,61000,108000,0.44
+PRD061,Fashion Item 61,Fashion,Sub-Fashion,167000,296500,0.44
+PRD062,Fashion Item 62,Fashion,Sub-Fashion,599000,1089500,0.45
+PRD063,Fashion Item 63,Fashion,Sub-Fashion,706000,1117000,0.37
+PRD064,Fashion Item 64,Fashion,Sub-Fashion,350000,571000,0.39
+PRD065,Fashion Item 65,Fashion,Sub-Fashion,514000,735000,0.3
+PRD066,Fashion Item 66,Fashion,Sub-Fashion,789000,1503500,0.48
+PRD067,Fashion Item 67,Fashion,Sub-Fashion,319000,631000,0.49
+PRD068,Fashion Item 68,Fashion,Sub-Fashion,232000,387500,0.4
+PRD069,Fashion Item 69,Fashion,Sub-Fashion,158000,300500,0.47
+PRD070,Fashion Item 70,Fashion,Sub-Fashion,355000,667500,0.47
+PRD071,Fashion Item 71,Fashion,Sub-Fashion,569000,984000,0.42
+PRD072,Fashion Item 72,Fashion,Sub-Fashion,206000,329500,0.37
+PRD073,Fashion Item 73,Fashion,Sub-Fashion,215000,363000,0.41
+PRD074,Fashion Item 74,Fashion,Sub-Fashion,593000,1148500,0.48
+PRD075,Fashion Item 75,Fashion,Sub-Fashion,663000,1044000,0.36
+PRD076,Fashion Item 76,Fashion,Sub-Fashion,69000,102000,0.32
+PRD077,Fashion Item 77,Fashion,Sub-Fashion,421000,803000,0.48
+PRD078,Fashion Item 78,Fashion,Sub-Fashion,364000,558000,0.35
+PRD079,Fashion Item 79,Fashion,Sub-Fashion,296000,564500,0.48
+PRD080,Fashion Item 80,Fashion,Sub-Fashion,130000,190500,0.32
+PRD081,Groceries Item 81,Groceries,Sub-Groceries,129000,144500,0.11
+PRD082,Groceries Item 82,Groceries,Sub-Groceries,141000,157500,0.1
+PRD083,Groceries Item 83,Groceries,Sub-Groceries,37000,41000,0.1
+PRD084,Groceries Item 84,Groceries,Sub-Groceries,145000,154500,0.06
+PRD085,Groceries Item 85,Groceries,Sub-Groceries,140000,157500,0.11
+PRD086,Groceries Item 86,Groceries,Sub-Groceries,113000,128000,0.12
+PRD087,Groceries Item 87,Groceries,Sub-Groceries,143000,159500,0.1
+PRD088,Groceries Item 88,Groceries,Sub-Groceries,56000,62000,0.1
+PRD089,Groceries Item 89,Groceries,Sub-Groceries,107000,121500,0.12
+PRD090,Groceries Item 90,Groceries,Sub-Groceries,100000,109000,0.08
+PRD091,Groceries Item 91,Groceries,Sub-Groceries,137000,149000,0.08
+PRD092,Groceries Item 92,Groceries,Sub-Groceries,68000,73000,0.07
+PRD093,Groceries Item 93,Groceries,Sub-Groceries,91000,96000,0.05
+PRD094,Groceries Item 94,Groceries,Sub-Groceries,146000,156500,0.07
+PRD095,Groceries Item 95,Groceries,Sub-Groceries,61000,64000,0.05
+PRD096,Groceries Item 96,Groceries,Sub-Groceries,20000,21500,0.07
+PRD097,Groceries Item 97,Groceries,Sub-Groceries,13000,14500,0.11
+PRD098,Groceries Item 98,Groceries,Sub-Groceries,23000,25000,0.09
+PRD099,Groceries Item 99,Groceries,Sub-Groceries,76000,84000,0.1
+PRD100,Groceries Item 100,Groceries,Sub-Groceries,59000,64500,0.09
+PRD101,Groceries Item 101,Groceries,Sub-Groceries,126000,135000,0.07
+PRD102,Groceries Item 102,Groceries,Sub-Groceries,126000,141000,0.11
+PRD103,Groceries Item 103,Groceries,Sub-Groceries,53000,56000,0.06
+PRD104,Groceries Item 104,Groceries,Sub-Groceries,115000,124500,0.07
+PRD105,Groceries Item 105,Groceries,Sub-Groceries,110000,120000,0.08
+PRD106,Groceries Item 106,Groceries,Sub-Groceries,18000,20000,0.1
+PRD107,Groceries Item 107,Groceries,Sub-Groceries,30000,31500,0.05
+PRD108,Groceries Item 108,Groceries,Sub-Groceries,91000,102000,0.11
+PRD109,Groceries Item 109,Groceries,Sub-Groceries,32000,34500,0.07
+PRD110,Groceries Item 110,Groceries,Sub-Groceries,53000,58000,0.09
+PRD111,Groceries Item 111,Groceries,Sub-Groceries,40000,43500,0.08
+PRD112,Groceries Item 112,Groceries,Sub-Groceries,76000,83000,0.08
+PRD113,Groceries Item 113,Groceries,Sub-Groceries,24000,26000,0.08
+PRD114,Groceries Item 114,Groceries,Sub-Groceries,145000,153500,0.06
+PRD115,Groceries Item 115,Groceries,Sub-Groceries,143000,160500,0.11
+PRD116,Groceries Item 116,Groceries,Sub-Groceries,28000,31500,0.11
+PRD117,Groceries Item 117,Groceries,Sub-Groceries,65000,69500,0.06
+PRD118,Groceries Item 118,Groceries,Sub-Groceries,129000,141000,0.08
+PRD119,Groceries Item 119,Groceries,Sub-Groceries,107000,120500,0.11
+PRD120,Groceries Item 120,Groceries,Sub-Groceries,47000,51000,0.08
+PRD121,Office Supplies Item 121,Office Supplies,Sub-Office Supplies,109000,132500,0.18
+PRD122,Office Supplies Item 122,Office Supplies,Sub-Office Supplies,210000,272000,0.23
+PRD123,Office Supplies Item 123,Office Supplies,Sub-Office Supplies,83000,103000,0.19
+PRD124,Office Supplies Item 124,Office Supplies,Sub-Office Supplies,197000,262500,0.25
+PRD125,Office Supplies Item 125,Office Supplies,Sub-Office Supplies,152000,194000,0.22
+PRD126,Office Supplies Item 126,Office Supplies,Sub-Office Supplies,134000,160500,0.17
+PRD127,Office Supplies Item 127,Office Supplies,Sub-Office Supplies,85000,102500,0.17
+PRD128,Office Supplies Item 128,Office Supplies,Sub-Office Supplies,24000,30500,0.21
+PRD129,Office Supplies Item 129,Office Supplies,Sub-Office Supplies,148000,175500,0.16
+PRD130,Office Supplies Item 130,Office Supplies,Sub-Office Supplies,90000,106500,0.16
+PRD131,Office Supplies Item 131,Office Supplies,Sub-Office Supplies,159000,198000,0.2
+PRD132,Office Supplies Item 132,Office Supplies,Sub-Office Supplies,245000,320500,0.24
+PRD133,Office Supplies Item 133,Office Supplies,Sub-Office Supplies,50000,59000,0.16
+PRD134,Office Supplies Item 134,Office Supplies,Sub-Office Supplies,140000,166500,0.16
+PRD135,Office Supplies Item 135,Office Supplies,Sub-Office Supplies,57000,67500,0.16
+PRD136,Office Supplies Item 136,Office Supplies,Sub-Office Supplies,27000,34500,0.22
+PRD137,Office Supplies Item 137,Office Supplies,Sub-Office Supplies,70000,86500,0.19
+PRD138,Office Supplies Item 138,Office Supplies,Sub-Office Supplies,237000,299000,0.21
+PRD139,Office Supplies Item 139,Office Supplies,Sub-Office Supplies,158000,200000,0.21
+PRD140,Office Supplies Item 140,Office Supplies,Sub-Office Supplies,168000,199500,0.16
+PRD141,Office Supplies Item 141,Office Supplies,Sub-Office Supplies,178000,225000,0.21
+PRD142,Office Supplies Item 142,Office Supplies,Sub-Office Supplies,143000,174500,0.18
+PRD143,Office Supplies Item 143,Office Supplies,Sub-Office Supplies,76000,91500,0.17
+PRD144,Office Supplies Item 144,Office Supplies,Sub-Office Supplies,193000,236000,0.18
+PRD145,Office Supplies Item 145,Office Supplies,Sub-Office Supplies,77000,95000,0.19
+PRD146,Office Supplies Item 146,Office Supplies,Sub-Office Supplies,181000,230500,0.21
+PRD147,Office Supplies Item 147,Office Supplies,Sub-Office Supplies,127000,155000,0.18
+PRD148,Office Supplies Item 148,Office Supplies,Sub-Office Supplies,202000,267000,0.24
+PRD149,Office Supplies Item 149,Office Supplies,Sub-Office Supplies,12000,15000,0.2
+PRD150,Office Supplies Item 150,Office Supplies,Sub-Office Supplies,154000,205000,0.25
